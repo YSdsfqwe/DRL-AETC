@@ -1,0 +1,7 @@
+# Required Python packages for the DRL‑AETC project
+numpy
+torch>=2.0
+networkx
+matplotlib
+tqdm
+typing_extensions
